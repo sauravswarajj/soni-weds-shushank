@@ -1,0 +1,6 @@
+*.HEIC
+*.heif
+*.jpeg
+*.jpg
+*-not-final.html
+.DS_Store
